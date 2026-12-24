@@ -1,3 +1,67 @@
 <resources>
-    <string name="app_name">rgr_kitpo</string>
+    <!-- Приложение -->
+    <string name="app_name">КиТПО: односвязный список</string>
+    <string name="header_title">КиТПО · односвязный список</string>
+
+    <!-- Поля ввода -->
+    <string name="label_type">Тип данных</string>
+    <string name="label_value">Значение</string>
+    <string name="label_index">Индекс</string>
+    <string name="hint_bitset">{1, 5, 10} или 1 5 10</string>
+    <string name="hint_string">Введите текст</string>
+    <string name="hint_value">Значение</string>
+    <string name="hint_index">0</string>
+
+    <!-- Кнопки -->
+    <string name="btn_add_end">В конец</string>
+    <string name="btn_find">Найти</string>
+    <string name="btn_insert">Вставить</string>
+    <string name="btn_get">Получить</string>
+    <string name="btn_remove">Удалить</string>
+    <string name="btn_sort">Сортировать</string>
+    <string name="btn_format_txt">Формат: TXT</string>
+    <string name="btn_format_json">Формат: JSON</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_load">Загрузить</string>
+    <string name="btn_clear">Очистить</string>
+
+    <!-- Список -->
+    <string name="list_title">Содержимое (%1$d)</string>
+    <string name="list_title_initial">Содержимое (0)</string>
+    <string name="empty_list">Список пуст</string>
+    <string name="row_index">[%1$d]</string>
+
+    <!-- Строка состояния: тексты ЛР1 (HelloController), дословно -->
+    <string name="status_initial">Выберите тип данных и начните работу</string>
+    <string name="status_type">"Тип: %1$s.  Элементов: %2$d"</string>
+    <string name="status_added">Добавлено в конец: %1$s</string>
+    <string name="status_inserted">Вставлено [%1$d]: %2$s</string>
+    <string name="status_element">Элемент [%1$d] = %2$s</string>
+    <string name="status_removed">Удалён [%1$d]: %2$s</string>
+    <string name="status_sorted">Список отсортирован</string>
+    <string name="status_found">Найдено: %1$s</string>
+    <string name="status_not_found">"Не найдено: \"%1$s\""</string>
+    <string name="status_format_json">Формат сериализации: JSON</string>
+    <string name="status_format_txt">Формат сериализации: TXT</string>
+    <string name="status_saved">Сохранено: %1$s</string>
+    <string name="status_loaded">Загружено %1$d элементов из %2$s</string>
+    <string name="status_cleared">Список очищен</string>
+
+    <!-- Ошибки: тексты ЛР1 (HelloController), дословно -->
+    <string name="err_first_type">Сначала выберите тип данных</string>
+    <string name="err_index">Ошибка: индекс — целое число</string>
+    <string name="err_input">Ошибка ввода: %1$s</string>
+    <string name="err_common">Ошибка: %1$s</string>
+    <string name="err_sort">Ошибка сортировки: %1$s</string>
+    <string name="err_find">Ошибка поиска: %1$s</string>
+    <string name="err_save">Ошибка сохранения: %1$s</string>
+    <string name="err_load">Ошибка загрузки: %1$s</string>
+
+    <!-- Подписи иконок (accessibility) -->
+    <string name="cd_add_end">Добавить в конец</string>
+    <string name="cd_find">Найти элемент</string>
+    <string name="cd_sort">Сортировать список</string>
+    <string name="cd_save">Сохранить список в файл</string>
+    <string name="cd_load">Загрузить список из файла</string>
+    <string name="cd_clear">Очистить список</string>
 </resources>

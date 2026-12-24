@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Палитра — из темы Material 3; «консольные» токены: панель статуса, индексы строк списка -->
+    <color name="console_bg">#101418</color>
+    <color name="console_text">#8BE9A8</color>
+    <color name="console_dim">#5F7266</color>
 </resources>
