@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ночная тема: панель статуса остаётся тёмной, текст консоли светлее -->
+    <color name="console_bg">#0A0E11</color>
+    <color name="console_text">#9BE8B4</color>
+    <color name="console_dim">#93A79A</color>
+</resources>
